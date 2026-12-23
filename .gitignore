@@ -1,0 +1,16 @@
+expenses.csv 
+# The virtual environment: pip install -r requirements.txt brings it back
+.venv/
+venv/
+
+# Python's cache
+__pycache__/
+*.pyc
+
+# Secrets: never put these on GitHub
+.env
+
+# Editor and system files
+.DS_Store
+Thumbs.db
+.vscode/
